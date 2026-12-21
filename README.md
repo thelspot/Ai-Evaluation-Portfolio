@@ -11,7 +11,7 @@ Nine original, AI-assisted independent work samples spanning LLM evaluation, saf
 | Project | Evidence | Validation status |
 | --- | --- | --- |
 | [LLM Evaluation Benchmark](benchmark/) | 50 questions, reference answers, scoring rubric and response template | Baseline: 15/15 passes; [advanced challenge: 15 responses, final report](benchmark/advanced/final_results.md); 30 total captures; full bank not executed |
-| [AI Safety & Reliability](safety/) | 12 controlled safety scenarios, severity rubric, mitigations | Live responses pending |
+| [AI Safety & Reliability](safety/) | 12 controlled safety scenarios, severity rubric, mitigations | [Three advanced reviewer cases completed; six synthetic candidates](safety/advanced-response-evaluation-results.md); live suite unexecuted |
 | [Product Management](product/) | ResolveDesk PRD and backlog of 10 user stories | Fictional product concept |
 | [Business Analysis](business/) | Requirements, process redesign and traceability matrix | Fictional case study |
 | [Software Quality Assurance](qa/) | Python rule module, test cases and execution log | 13 unit tests passed |
