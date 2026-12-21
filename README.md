@@ -1,0 +1,36 @@
+# AI Evaluation Portfolio
+
+**Tochukwu Ahuruezenma — AI Training & Evaluation Specialist**
+
+[Explore the professional portfolio website](https://tochukwu-ai-evaluation-portfolio.theldoboss.chatgpt.site)
+
+Eight original, AI-assisted independent work samples spanning LLM evaluation, safety, software QA, annotation, product management, business analysis, automation and analytics. All datasets and business scenarios are synthetic. No employer or client data is included.
+
+## Projects
+
+| Project | Evidence | Validation status |
+| --- | --- | --- |
+| [LLM Evaluation Benchmark](benchmark/) | 50 questions, reference answers, scoring rubric and response template | Live model testing pending |
+| [AI Safety & Reliability](safety/) | 12 controlled safety scenarios, severity rubric, mitigations | Live responses pending |
+| [Product Management](product/) | ResolveDesk PRD and backlog of 10 user stories | Fictional product concept |
+| [Business Analysis](business/) | Requirements, process redesign and traceability matrix | Fictional case study |
+| [Software Quality Assurance](qa/) | Python rule module, test cases and execution log | 13 unit tests passed |
+| [Multimodal Annotation](annotation/) | 12 generated frames, 36 bounding boxes, 3 tracks | Programmatic checks passed; manual tool review pending |
+| [Workflow Automation](automation/) | n8n prototype, JavaScript validation, test script | Five assertions passed; n8n execution pending |
+| [Product Analytics](analytics/) | 240 synthetic tickets, SLA analysis and reproducible data | Synthetic analytics computed |
+
+## Reproduce the checks
+
+With Python 3 and Node.js installed, run these commands from the repository root:
+
+```bash
+(cd qa && python test_resolve_rules.py)
+(cd automation && node test.js)
+(cd analytics && python analyze.py)
+```
+
+For model evaluation, use the benchmark questions and rubric, capture raw model responses and versions, then run the scoring script against the filled capture file. Do not infer live results from synthetic inputs.
+
+## Responsible use and limitations
+
+These projects are learning and demonstration artifacts prepared with AI assistance, not prior employer deliverables. They do not claim real customer outcomes, measured model rankings, manual CVAT performance, or production n8n deployment. See [validation notes](portfolio_notes.md) and individual project READMEs for remaining work.

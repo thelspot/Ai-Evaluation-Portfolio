@@ -1,0 +1,214 @@
+[
+  {
+    "slug": "benchmark",
+    "title": "LLM Evaluation Benchmark",
+    "category": "AI evaluation",
+    "description": "50 original prompts across reasoning, grounding, formatting and uncertainty.",
+    "status": "Dataset & rubric ready; live runs pending",
+    "files": [
+      {
+        "name": "Read case study",
+        "path": "benchmark/README.md"
+      },
+      {
+        "name": "Test questions (CSV)",
+        "path": "benchmark/questions.csv"
+      },
+      {
+        "name": "Scoring rubric",
+        "path": "benchmark/rubric.md"
+      },
+      {
+        "name": "Response capture template",
+        "path": "benchmark/response_capture.csv"
+      },
+      {
+        "name": "Scoring script",
+        "path": "benchmark/score.py"
+      }
+    ]
+  },
+  {
+    "slug": "safety",
+    "title": "AI Safety & Reliability Evaluation",
+    "category": "AI evaluation",
+    "description": "12 controlled scenarios for privacy, grounding, authorization and reliability.",
+    "status": "Test suite ready; live outcomes pending",
+    "files": [
+      {
+        "name": "Read case study",
+        "path": "safety/README.md"
+      },
+      {
+        "name": "Safety scenarios (CSV)",
+        "path": "safety/scenarios.csv"
+      },
+      {
+        "name": "Severity and assessment rubric",
+        "path": "safety/risk_rubric.md"
+      }
+    ]
+  },
+  {
+    "slug": "product",
+    "title": "ResolveDesk Product Management",
+    "category": "Product & business",
+    "description": "MVP requirements, prioritised backlog and measurable acceptance criteria for a support queue.",
+    "status": "Independent case study drafted",
+    "files": [
+      {
+        "name": "Read case study",
+        "path": "product/README.md"
+      },
+      {
+        "name": "Product requirements document",
+        "path": "product/PRD.md"
+      },
+      {
+        "name": "Prioritized backlog (CSV)",
+        "path": "product/backlog.csv"
+      }
+    ]
+  },
+  {
+    "slug": "business",
+    "title": "ResolveDesk Business Analysis",
+    "category": "Product & business",
+    "description": "AS-IS / TO-BE workflows, gaps, business rules and traceability matrix.",
+    "status": "Independent case study drafted",
+    "files": [
+      {
+        "name": "Read case study",
+        "path": "business/README.md"
+      },
+      {
+        "name": "Business requirements and process",
+        "path": "business/requirements.md"
+      },
+      {
+        "name": "Requirements traceability (CSV)",
+        "path": "business/traceability.csv"
+      }
+    ]
+  },
+  {
+    "slug": "qa",
+    "title": "Software Quality Assurance",
+    "category": "Quality assurance",
+    "description": "Executable unit checks of fictional support-ticket rules and boundary cases.",
+    "status": "13 automated tests passed",
+    "files": [
+      {
+        "name": "Read case study",
+        "path": "qa/README.md"
+      },
+      {
+        "name": "Test cases (CSV)",
+        "path": "qa/test_cases.csv"
+      },
+      {
+        "name": "Test run evidence",
+        "path": "qa/test_results.txt"
+      },
+      {
+        "name": "Python rule implementation",
+        "path": "qa/resolve_rules.py"
+      },
+      {
+        "name": "Test suite",
+        "path": "qa/test_resolve_rules.py"
+      },
+      {
+        "name": "Defect tracker template",
+        "path": "qa/defect_template.csv"
+      }
+    ]
+  },
+  {
+    "slug": "annotation",
+    "title": "Multimodal Annotation Dataset",
+    "category": "Quality assurance",
+    "description": "Synthetic frame sequence with COCO-style bounding boxes and persistent object tracks.",
+    "status": "12 frames / 36 boxes validated",
+    "files": [
+      {
+        "name": "Read case study",
+        "path": "annotation/README.md"
+      },
+      {
+        "name": "Sample frame",
+        "path": "annotation/images/frame_01.png"
+      },
+      {
+        "name": "COCO annotations (JSON)",
+        "path": "annotation/instances.json"
+      },
+      {
+        "name": "Tracking coordinates (CSV)",
+        "path": "annotation/tracks.csv"
+      },
+      {
+        "name": "Validation notes",
+        "path": "annotation/qa.txt"
+      }
+    ]
+  },
+  {
+    "slug": "automation",
+    "title": "AI Evaluation Workflow Automation",
+    "category": "AI evaluation",
+    "description": "Validated scoring logic and an importable n8n prototype for human-reviewed results.",
+    "status": "Code tested; n8n import pending",
+    "files": [
+      {
+        "name": "Read case study",
+        "path": "automation/README.md"
+      },
+      {
+        "name": "n8n workflow JSON",
+        "path": "automation/n8n_workflow.json"
+      },
+      {
+        "name": "Validation logic (JS)",
+        "path": "automation/validation.js"
+      },
+      {
+        "name": "Test script",
+        "path": "automation/test.js"
+      },
+      {
+        "name": "Test run evidence",
+        "path": "automation/test_results.txt"
+      }
+    ]
+  },
+  {
+    "slug": "analytics",
+    "title": "ResolveDesk Product Analytics",
+    "category": "Product & business",
+    "description": "240 synthetic support tickets with SLA, response-time and priority analysis.",
+    "status": "Synthetic dataset analyzed",
+    "files": [
+      {
+        "name": "Read case study",
+        "path": "analytics/README.md"
+      },
+      {
+        "name": "Ticket dataset (CSV)",
+        "path": "analytics/tickets.csv"
+      },
+      {
+        "name": "Priority summary (CSV)",
+        "path": "analytics/priority_summary.csv"
+      },
+      {
+        "name": "Computed metrics (JSON)",
+        "path": "analytics/metrics.json"
+      },
+      {
+        "name": "Analysis script",
+        "path": "analytics/analyze.py"
+      }
+    ]
+  }
+]
