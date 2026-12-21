@@ -8,8 +8,8 @@ A 50-item benchmark with reference answers, item-specific criteria and a consist
 Collect three models’ raw outputs using identical prompts and conditions; score blindly against gold answers and record disagreement. Compare pass rates by category with denominators.
 ## Evidence
 Question set and scorer are original, synthetic, reproducible work samples. A five-item pilot has been run with all three models (15 submitted responses). See [pilot results](pilot_results.md) and [raw responses and scores](pilot_responses.csv). Each model passed 5/5 under the provisional scoring; no model ranking is claimed.
-## Next validation
-Complete the remaining 45 questions per model, verify scoring decisions, and document model versions, run dates and conditions.
+## Validation scope
+The completed portfolio exercise comprises the five-item pilot and five advanced cases per model. The remaining 45 questions from the original question bank are available for future validation, not reported as executed.
 
 ## Advanced challenge benchmark
-A separate preregistered three-case challenge includes SLA audit, financial reconciliation and constrained roadmap optimization. [View the advanced results](advanced/results.md) with per-check scores, captured outputs and limitations.
+A separate preregistered five-case challenge includes SLA audit, financial reconciliation, constrained roadmap optimization, software-recording quality review, and release-gate auditing. [Final results and combined scores](advanced/final_results.md). [Initial results](advanced/results.md), [final prompts](advanced/final_cases.md), [final scoring key](advanced/final_answer_key.md), and [final captures](advanced/final_responses.json) are preserved. This completes the selected benchmark exercise; it is not a statistically representative model ranking.
