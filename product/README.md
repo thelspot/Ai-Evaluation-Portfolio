@@ -8,3 +8,6 @@ A fictional product concept with triage, assignment, ticket state, audit history
 Delay automated routing until the team can validate manual routing rules; defer external integrations. Prioritize permissions and SLA logic ahead of export.
 ## Evidence
 PRD and ten user stories with testable acceptance criteria. Proposed metrics are targets rather than measured results. This is a concept, not a deployed customer product.
+
+## Advanced pilot decision v2.0
+[Reviewer decision memo](pilot-decision-memo.md), [decision brief](pilot-decision-brief.md), [PRD addendum, stakeholder plan, roadmap and risk register](pilot-prd-addendum.md), [prioritized backlog and traceability](../business/pilot-traceability.csv), and [acceptance plan and interview guide](../business/pilot-uat-plan.md). Revised capacity 22 implementation + 3 protected acceptance points. Planning assessment complete; pilot remains conditional hold, acceptance tests not run.
