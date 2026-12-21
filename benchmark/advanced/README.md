@@ -1,0 +1,3 @@
+# Advanced AI Reliability Benchmark (v1.0)
+
+Three complex, synthetic, multi-stage tasks. The collection is a distinct challenge pilot following the elementary baseline; it does not modify earlier results. Prompts: [cases.md](cases.md). Fixed reference answers and ten-point case rubrics: [answer_key.md](answer_key.md). All records and business scenarios are fictional. Use the exact prompt in a fresh chat, with consistent tool settings; preserve the first output and displayed model/version, execution date and conditions. Do not show the reference answers to the models. Record actual responses and observable errors before ranking. No advanced runs have been collected yet.
