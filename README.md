@@ -15,7 +15,7 @@ Nine original, AI-assisted independent work samples spanning LLM evaluation, saf
 | [Product Management](product/) | ResolveDesk PRD and backlog of 10 user stories | Fictional product concept |
 | [Business Analysis](business/) | Requirements, process redesign and traceability matrix | Fictional case study |
 | [Software Quality Assurance](qa/) | Python rule module, test cases and execution log | 13 unit tests passed |
-| [Software Workflow Video Review](software-review/SR-01-review-brief.md) | Original staged video, fixed review rubric and [review workspace](https://tochukwu-ai-evaluation-portfolio.theldoboss.chatgpt.site/projects/software-review/index.html) | Reviewer assessment pending |
+| [Software Workflow Video Review](software-review/SR-01-review-brief.md) | Original staged video, fixed review rubric and [review workspace](https://tochukwu-ai-evaluation-portfolio.theldoboss.chatgpt.site/projects/software-review/index.html) | [Calibrated review complete: EDIT, four major defects](software-review/SR-01-final-review.md) |
 | [Multimodal Annotation](annotation/) | 12 generated frames, 36 bounding boxes, 3 tracks | Programmatic checks passed; manual tool review pending |
 | [Workflow Automation](automation/) | n8n prototype, JavaScript validation, test script | Five assertions passed; n8n execution pending |
 | [Product Analytics](analytics/) | 240 synthetic tickets, SLA analysis and reproducible data | Synthetic analytics computed |
