@@ -10,3 +10,6 @@ Collect three models’ raw outputs using identical prompts and conditions; scor
 Question set and scorer are original, synthetic, reproducible work samples. A five-item pilot has been run with all three models (15 submitted responses). See [pilot results](pilot_results.md) and [raw responses and scores](pilot_responses.csv). Each model passed 5/5 under the provisional scoring; no model ranking is claimed.
 ## Next validation
 Complete the remaining 45 questions per model, verify scoring decisions, and document model versions, run dates and conditions.
+
+## Advanced challenge benchmark
+A separate preregistered three-case challenge includes SLA audit, financial reconciliation and constrained roadmap optimization. [View the advanced results](advanced/results.md) with per-check scores, captured outputs and limitations.
