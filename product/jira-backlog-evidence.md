@@ -7,8 +7,19 @@
 - Two epics, ten stories and four tasks (16 records); 14 verified child-parent relationships.
 - 31 unique native Blocks dependencies, verified from both endpoints (62 link entries).
 - Seven selected implementation stories: 22 planned effort points, plus a shared protected three-point testing reserve. Total 25. Four deferred items total 10 points.
-- All records are To Do. Native sprint support is unavailable on this board; point estimates are in descriptions. No sprint/velocity or completed implementation claimed.
+- All records are To Do. Backlog, sprints and estimation are enabled; three future sprints and ten native story-point estimates were created and verified on 2026-12-22. No active sprint, velocity or completed implementation claimed.
 - Release decision: **conditional HOLD**. Integration, security and recovery validation are not run.
+
+## Verified sprint configuration (planning only)
+
+| Future sprint | Assigned work | Native estimate | Goal |
+|---|---|---:|---|
+| ResolveDesk 01 — Foundation & core workflow | THEL-8, THEL-3, THEL-4, THEL-5, THEL-6 | 15 | Role contract and auditable core workflow |
+| ResolveDesk 02 — SLA & analytics | THEL-7, THEL-10 | 7 | SLA and independently reconciled metrics |
+| ResolveDesk 03 — Acceptance & release gates | THEL-14, THEL-15, THEL-16 | 3 | Evidence-based release decision |
+| Total | 10 items | 25 | No release without acceptance evidence |
+
+The three testing tasks each hold one point within the existing protected three-point reserve, not extra capacity. Four deferred implementation items are excluded from these sprints. All three sprints are in future state: dates, actual execution, velocity and completion are not claimed. The seven implementation estimates and three reserve estimates were separately read back from Jira. Publication of the sprint names, ticket allocations and estimates was approved by the portfolio owner.
 
 ## Work-item register
 
@@ -27,9 +38,9 @@
 | THEL-11 | Story | P09 — Exact ID search | THEL-2 | 2 | To Do |
 | THEL-12 | Story | P10 — CSV export | THEL-2 | 3 | To Do |
 | THEL-13 | Task | P11 — Export role and field-minimization controls | THEL-2 | 2 | To Do |
-| THEL-14 | Task | G01 — Selected-story acceptance and metrics verification | THEL-1 | — | To Do |
-| THEL-15 | Task | G02 — Security and negative authorization verification | THEL-1 | — | To Do |
-| THEL-16 | Task | G03 — Backup restore reconciliation and release decision | THEL-1 | — | To Do |
+| THEL-14 | Task | G01 — Selected-story acceptance and metrics verification | THEL-1 | 1 | To Do |
+| THEL-15 | Task | G02 — Security and negative authorization verification | THEL-1 | 1 | To Do |
+| THEL-16 | Task | G03 — Backup restore reconciliation and release decision | THEL-1 | 1 | To Do |
 
 ## Dependency relationships
 
