@@ -39,7 +39,7 @@ The server binds to loopback only. Import the collection into Postman on the sam
 | U09 | P08/BR-07 | 3/4 met=75%; 4/6 timed=66.67%; missing=1, invalid=1; median 40 | PASS |
 | U10 | P08/BR-07 | 3/4 open assigned=75%; closed excluded; empty valid timing denominator returns null | PASS |
 | U11 | Recovery | SQLite backup restored; full ID/row and audit history comparison equals before; integrity ok; role boundary retained | PASS (local lab) |
-| U12 | Workaround | Aggregate-only approved fields, access logging, unauthorized viewer blocked; manual linked follow-up preserves original row | TECHNICAL PASS; manual SOP approval pending |
+| U12 | Workaround | Aggregate-only approved fields, access logging, unauthorized viewer blocked; manual linked follow-up preserves original row | TECHNICAL PASS; portfolio reviewer approved SOP |
 
 Additional regressions R01–R06: invalid timing/priority, spoofed role, repeat first response idempotence, disabled deferred reopen/export and terminal-state guard, validation, and malformed assignee type. All six passed in final run.
 
@@ -56,6 +56,6 @@ Additional regressions R01–R06: invalid timing/priority, spoofed role, repeat 
 
 ## Release decision
 
-**CONDITIONAL HOLD**. Technical checks pass for this local prototype, not for a production deployment. The manual aggregate reporting/follow-up SOP still requires portfolio reviewer approval. No actual stakeholder sign-off, manual UI usability evaluation, performance/load, production identity/authentication or full security assessment is claimed. P07/P09/P10/P11 remain deferred; the ticket-detail endpoint serves scoped access, not an exact-ID search feature. No live rollout or real-world achieved KPI improvements. The prior 13 pure-rule tests are separate, not double-counted.
+**CONDITIONAL HOLD**. Technical checks pass for this local prototype, not for a production deployment. The portfolio reviewer approved the manual aggregate reporting/follow-up SOP on 22 December 2026. The restricted-folder control remains a proposed operational procedure rather than executed evidence. No actual stakeholder sign-off, manual UI usability evaluation, performance/load, production identity/authentication or full security assessment is claimed. P07/P09/P10/P11 remain deferred; the ticket-detail endpoint serves scoped access, not an exact-ID search feature. No live rollout or real-world achieved KPI improvements. The prior 13 pure-rule tests are separate, not double-counted.
 
-See [proposed manual SOP](manual-sop.md) and [source code](app.py).
+See [portfolio-approved manual SOP](manual-sop.md) and [source code](app.py).
