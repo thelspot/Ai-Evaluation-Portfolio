@@ -1,5 +1,5 @@
-# ResolveDesk v2.0 — Manual operating procedure (proposed)
-Status: **Pending owner review**. Fictional scenario; no actual stakeholder approval.
+# ResolveDesk v2.0 — Manual operating procedure (portfolio approved)
+Status: **Approved by the portfolio reviewer on 22 December 2026**. The reviewer confirmed approval in the portfolio conversation. Fictional scenario; no actual stakeholder approval or restricted-folder execution.
 
 1. An authorized Lead/Admin uses the aggregate-report endpoint to produce weekly counts only: priority totals, SLA met, SLA breached, missing first-response data, and unassigned open tickets.
 2. Verify totals against valid source cohort, document time window and missing/invalid counts separately in review notes. Never include ticket identifiers, names, free-text bodies or raw PII in executive reporting.
