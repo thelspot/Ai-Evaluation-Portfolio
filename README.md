@@ -12,9 +12,9 @@ Nine original, AI-assisted independent work samples spanning LLM evaluation, saf
 | --- | --- | --- |
 | [LLM Evaluation Benchmark](benchmark/) | 50 questions, reference answers, scoring rubric and response template | Baseline: 15/15 passes; [advanced challenge: 15 responses, final report](benchmark/advanced/final_results.md); 30 total captures; full bank not executed |
 | [AI Safety & Reliability](safety/) | 12 controlled safety scenarios, severity rubric, mitigations | [Three advanced reviewer cases completed; six synthetic candidates](safety/advanced-response-evaluation-results.md); live suite unexecuted |
-| [Product Management](product/) | ResolveDesk v2.0 PRD, 11-story backlog, [reviewer decision memo](product/pilot-decision-memo.md) | Planning review complete; pilot conditional hold |
-| [Business Analysis](business/) | [Requirements traceability and acceptance plan](business/pilot-uat-plan.md), stakeholder and risk analysis | Planning review complete; UAT not run |
-| [Software Quality Assurance](qa/) | Python rule module, test cases and execution log | 13 unit tests passed |
+| [Product Management](product/) | ResolveDesk v2.0 PRD, 11-story backlog, [reviewer decision memo](product/pilot-decision-memo.md) | [Jira planning verified, 3 future sprints](product/jira-backlog-evidence.md); pilot conditional hold |
+| [Business Analysis](business/) | [Requirements traceability and acceptance plan](business/pilot-uat-plan.md), stakeholder and risk analysis | [Local UAT-linked technical results](qa/resolvedesk-pilot/); SOP sign-off pending |
+| [Software Quality Assurance](qa/) | Python rule checks plus [executable ResolveDesk API/SQLite quality lab](qa/resolvedesk-pilot/) | 13 prior unit tests; 18/18 final integration and regression checks passed; one genuine defect reproduced and fixed |
 | [Software Workflow Video Review](software-review/SR-01-review-brief.md) | Original staged video, fixed review rubric and [review workspace](https://tochukwu-ai-evaluation-portfolio.theldoboss.chatgpt.site/projects/software-review/index.html) | [Calibrated review complete: EDIT, four major defects](software-review/SR-01-final-review.md) |
 | [Multimodal Annotation](annotation/) | 12 generated frames, 36 bounding boxes, 3 tracks | Programmatic checks passed; manual tool review pending |
 | [Workflow Automation](automation/) | n8n prototype, JavaScript validation, test script | Five assertions passed; n8n execution pending |
@@ -25,7 +25,7 @@ Nine original, AI-assisted independent work samples spanning LLM evaluation, saf
 With Python 3 and Node.js installed, run these commands from the repository root:
 
 ```bash
-(cd qa && python test_resolve_rules.py)
+(cd qa && python test_resolve_rules.py)\n(cd qa/resolvedesk-pilot && python test_api.py && python baseline-check.py)
 (cd automation && node test.js)
 (cd analytics && python analyze.py)
 ```
