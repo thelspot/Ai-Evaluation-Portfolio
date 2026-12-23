@@ -18,7 +18,7 @@ Nine original, AI-assisted independent work samples spanning LLM evaluation, saf
 | [Software Workflow Video Review](software-review/SR-01-review-brief.md) | Original staged video, fixed review rubric and [review workspace](https://tochukwu-ai-evaluation-portfolio.theldoboss.chatgpt.site/projects/software-review/index.html) | [Calibrated review complete: EDIT, four major defects](software-review/SR-01-final-review.md) |
 | [Computer Vision Annotation & QA (CVAT)](annotation/) | 180 frames, 9 tracks, 59 segmentation instances; supporting CVAT-01 lab | Corrected native CVAT exports validated; 6 seeded defect scenarios resolved |
 | [Workflow Automation](automation/) | n8n prototype, JavaScript validation, test script | Five assertions passed; n8n execution pending |
-| [Product Analytics](analytics/) | 240 synthetic tickets, SLA analysis and reproducible data | Synthetic analytics computed |
+| [Product Analytics](analytics/) | 240 synthetic tickets, [interactive XLSX dashboard](https://tochukwu-ai-evaluation-portfolio.theldoboss.chatgpt.site/projects/analytics/ResolveDesk_SLA_Dashboard.xlsx), SLA and assignment coverage | Workbook formulas and filter verified |
 
 ## Reproduce the checks
 
