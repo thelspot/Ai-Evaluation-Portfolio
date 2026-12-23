@@ -16,7 +16,7 @@ Nine original, AI-assisted independent work samples spanning LLM evaluation, saf
 | [Business Analysis](business/) | [Requirements traceability and acceptance plan](business/pilot-uat-plan.md), stakeholder and risk analysis | [Local UAT-linked technical results](qa/resolvedesk-pilot/); portfolio SOP approved; production hold |
 | [Software Quality Assurance](qa/) | Python rule checks plus [executable ResolveDesk API/SQLite quality lab](qa/resolvedesk-pilot/) | 13 prior unit tests; 18/18 final integration and regression checks passed; one genuine defect reproduced and fixed |
 | [Software Workflow Video Review](software-review/SR-01-review-brief.md) | Original staged video, fixed review rubric and [review workspace](https://tochukwu-ai-evaluation-portfolio.theldoboss.chatgpt.site/projects/software-review/index.html) | [Calibrated review complete: EDIT, four major defects](software-review/SR-01-final-review.md) |
-| [Multimodal Annotation](annotation/) | 12 generated frames, 36 bounding boxes, 3 tracks | Programmatic checks passed; manual tool review pending |
+| [Computer Vision Annotation & QA (CVAT)](annotation/) | [Advanced tracking + instance segmentation](annotation/cvat-02/FINAL_REVIEW.md), 180 frames, 9 tracks, 59 instances | Native CVAT import/export verified; six seeded defect scenarios corrected; final checks passed |
 | [Workflow Automation](automation/) | n8n prototype, JavaScript validation, test script | Five assertions passed; n8n execution pending |
 | [Product Analytics](analytics/) | 240 synthetic tickets, SLA analysis and reproducible data | Synthetic analytics computed |
 
@@ -34,4 +34,4 @@ For model evaluation, use the benchmark questions and rubric, capture raw model 
 
 ## Responsible use and limitations
 
-These projects are learning and demonstration artifacts prepared with AI assistance, not prior employer deliverables. They do not claim real customer outcomes, measured model rankings, manual CVAT performance, or production n8n deployment. See [validation notes](portfolio_notes.md) and individual project READMEs for remaining work.
+These projects are learning and demonstration artifacts prepared with AI assistance, not prior employer deliverables. They do not claim real customer outcomes, measured model rankings, independent manual CVAT annotation performance, or production n8n deployment. See [validation notes](portfolio_notes.md) and individual project READMEs for remaining work.
