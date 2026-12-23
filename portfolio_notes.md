@@ -8,7 +8,7 @@ Updated December 23, 2026. Synthetic exercises; no employer or customer records.
 | Software testing | Python HTTP/SQLite, 18 passing final checks, recovery, Newman 6.2.3: 28 advanced API requests and 56 passing assertions | CLI evidence complete; desktop Postman GUI not executed. |
 | Software video review | Original recording and timestamped reviewer-confirmed calibration with four major defects | Complete condensed sample; no claim of first-pass independent defect detection. |
 | Model benchmarking and response evaluation | ChatGPT, Claude and Gemini captured responses; scoring and reviewer rationales | Keep advanced examples; do not run remaining basic bank just to inflate count. |
-| Analytics | Python and synthetic CSV, reconciled KPIs | Build one spreadsheet/dashboard in an actual tool and verify the figures. |
+| Analytics | Python, synthetic CSV and interactive XLSX with native chart, dropdown and formula checks | Complete workbook evidence; native Excel/Google Sheets session not executed. |
 | Automation | JavaScript assertions and n8n importable prototype | Execute in n8n only if appropriate and free; otherwise leave as optional prototype. |
 | Safety | Three advanced comparative response evaluations; 12 scenario bank | Do not claim the unexecuted bank or live red-team testing as completed. |
 
