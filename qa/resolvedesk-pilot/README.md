@@ -9,7 +9,7 @@ An original local-only demonstration product, built to test the selected pilot r
 - Input type validation was corrected; **18/18 final automated test methods passed** (including R06 and the 12 UAT-linked technical checks). See [initial run](initial-test-log.txt), [redacted failing run](defect-reproduction-redacted.txt), and [final run](final-test-log.txt).
 - Recovery was executed against temporary SQLite databases, including exact row comparison of tickets and audit events, database integrity check, and a negative authorization request after restoration.
 - [Independent baseline check](baseline-results.json) confirmed 240 unique tickets, 127/222 met (57.21%), 92.5% timed coverage, median 394.5 minutes. Separate synthetic slices: urgent 18/26 (69.23%); assignment 82/113 (72.57%). Open means Open/In progress in the source; resolved and closed are excluded. These are baseline figures, not product improvements.
-- A Postman-format [collection](resolvedesk.postman_collection.json) is provided for manual reproduction. It has 14 request steps and is JSON-valid; it was **not executed in Postman**. Actual execution used Python HTTP clients and SQLite.
+- A Postman-format [collection](resolvedesk.postman_collection.json) is provided for manual reproduction. It has 14 request steps and is JSON-valid; the original was subsequently executed using Newman (Postman CLI): 14 requests and 18 assertions passed. The expanded collection passed 28 requests and 56 assertions; see [actual advanced run](postman/README.md). Desktop Postman GUI was not used.
 
 ## Run from a checkout
 
@@ -59,3 +59,4 @@ Additional regressions R01–R06: invalid timing/priority, spoofed role, repeat 
 **CONDITIONAL HOLD**. Technical checks pass for this local prototype, not for a production deployment. The portfolio reviewer approved the manual aggregate reporting/follow-up SOP on 22 December 2026. The restricted-folder control remains a proposed operational procedure rather than executed evidence. No actual stakeholder sign-off, manual UI usability evaluation, performance/load, production identity/authentication or full security assessment is claimed. P07/P09/P10/P11 remain deferred; the ticket-detail endpoint serves scoped access, not an exact-ID search feature. No live rollout or real-world achieved KPI improvements. The prior 13 pure-rule tests are separate, not double-counted.
 
 See [portfolio-approved manual SOP](manual-sop.md) and [source code](app.py).
+
