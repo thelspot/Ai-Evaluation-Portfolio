@@ -9,7 +9,7 @@ Updated December 23, 2026. Synthetic exercises; no employer or customer records.
 | Software video review | Original recording and timestamped reviewer-confirmed calibration with four major defects | Complete condensed sample; no claim of first-pass independent defect detection. |
 | Model benchmarking and response evaluation | ChatGPT, Claude and Gemini captured responses; scoring and reviewer rationales | Keep advanced examples; do not run remaining basic bank just to inflate count. |
 | Analytics | Python, synthetic CSV and interactive XLSX with native chart, dropdown and formula checks | Complete workbook evidence; native Excel/Google Sheets session not executed. |
-| Automation | JavaScript assertions and n8n importable prototype | Execute in n8n only if appropriate and free; otherwise leave as optional prototype. |
+| Automation | Native n8n 2.50.18 CLI; two successful runs and 25/25 assertions | Complete local automation evidence; inactive, no production integration or GUI execution. |
 | Safety | Three advanced comparative response evaluations; 12 scenario bank | Do not claim the unexecuted bank or live red-team testing as completed. |
 
 Prioritize software QA, video review, response evaluation, CVAT and Jira-supported product/BA work. Retain calibration artifacts as supporting material. Avoid duplicate toy exercises, inflated skills, confidential materials, or claims of production outcomes. Candidate should be able to explain methods and personally demonstrate any tool operation represented as an individual skill.
