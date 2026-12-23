@@ -5,7 +5,7 @@ Updated December 23, 2026. Synthetic exercises; no employer or customer records.
 |---|---|---|
 | CVAT annotation | Native CVAT Online tracking and segmentation imports/exports, source-fidelity checks; user visual review | Complete. CVAT-02 flagship, CVAT-01 supporting. |
 | Product management and BA | Jira work items, epics, dependency links, future sprints, estimation, traceability and local UAT | Complete planning evidence; keep production hold and future sprint states. |
-| Software testing | Python HTTP/SQLite, actual defect reproduction, 18 passing final checks, recovery comparison | Postman collection exists but is not executed in Postman; run it if demonstrating Postman. |
+| Software testing | Python HTTP/SQLite, 18 passing final checks, recovery, Newman 6.2.3: 28 advanced API requests and 56 passing assertions | CLI evidence complete; desktop Postman GUI not executed. |
 | Software video review | Original recording and timestamped reviewer-confirmed calibration with four major defects | Complete condensed sample; no claim of first-pass independent defect detection. |
 | Model benchmarking and response evaluation | ChatGPT, Claude and Gemini captured responses; scoring and reviewer rationales | Keep advanced examples; do not run remaining basic bank just to inflate count. |
 | Analytics | Python and synthetic CSV, reconciled KPIs | Build one spreadsheet/dashboard in an actual tool and verify the figures. |
